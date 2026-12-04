@@ -1,32 +1,22 @@
+
 # Diabetes Risk Prediction
 
-## Project Description
-This project uses machine learning to predict diabetes risk.
+Проект прогнозирования диабета с использованием
+машинного обучения.
 
-## Dataset
-Diabetes_Risk_Dataset_synthetic.xlsx
+Algorithm: Logistic Regression
 
-## Algorithm
-Logistic Regression
+Dataset: Diabetes_Risk_Dataset_synthetic.xlsx
 
-## Features
-- Age
-- Sex
-- Education_level
-- Marital_status
-- Labor_status
-- Smoking
-- Alcohol_drinking
-- Physical_inactivity
-- High_salt_intake
-- BMI
-- Waist_circumference
+Target: Diabetes
 
-## Target
-Diabetes
+Features:
+Age, Sex, Education_level, Marital_status,
+Labor_status, Smoking, Alcohol_drinking,
+Physical_inactivity, High_salt_intake,
+BMI, Waist_circumference.
 
-## Model
-Logistic Regression (.pkl)
+Model: Logistic Regression
+Format: PKL
 
-## Purpose
-Educational and research purposes only.
+Note: Учебный проект на синтетических данных.
