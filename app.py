@@ -67,3 +67,9 @@ if submitted:
     except Exception as exc:
         st.error("Ошибка при прогнозировании.")
         st.code(f"{type(exc).__name__}: {exc}")
+
+st.divider()
+st.markdown(
+    "<p style='text-align: center; color: gray; font-size: 14px;'>Created by Ayan</p>",
+    unsafe_allow_html=True,
+)
